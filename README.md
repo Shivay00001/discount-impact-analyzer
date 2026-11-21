@@ -1,5 +1,7 @@
 # Discount Impact Analyzer
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Price, unit cost, volume and discount % -> margin before/after, profit kept, and the volume needed to make the same total profit. Warns when the discount exceeds the margin. **Estimate only — verify with your CA / contract.**
 
 ## Run
